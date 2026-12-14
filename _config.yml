@@ -1,0 +1,16 @@
+title: ElektroStart
+description: Jouw zomercursus gelijkstroomkringen
+lang: nl
+theme: minima
+baseurl: "/ElektroStart"
+url: ""
+permalink: pretty
+header_pages:
+  - index.md
+  - modules/stroomkring.md
+  - modules/grootheden.md
+  - modules/ohm.md
+  - modules/serie.md
+  - modules/parallel.md
+  - modules/gemengd.md
+  - eindtest.md
