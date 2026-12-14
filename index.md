@@ -1,9 +1,7 @@
 ---
-layout: home
-title: Start
+layout: page
+title: Van nul naar een stevige basis
 ---
-
-# Van nul naar een stevige basis
 
 Welkom bij **ElektroStart**. In zes korte modules ontdek je stap voor stap hoe
 gelijkstroomkringen werken. Je hoeft nog niets van elektriciteit te kennen.
